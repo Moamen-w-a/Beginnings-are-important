@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "name": "Moamen",
+    "email": "moamen@bdaiat.com",
+    "password": "123456",
+    "department": "تطوير البرمجيات",
+    "position": "مطور أول"
+  },
+  {
+    "id": 2,
+    "name": "فاطمة علي",
+    "email": "fatima@bdaiat.com",
+    "password": "123456",
+    "department": "إدارة المشاريع",
+    "position": "مدير مشروع"
+  },
+  {
+    "id": 3,
+    "name": "أحمد محمود",
+    "email": "ahmed@bdaiat.com",
+    "password": "123456",
+    "department": "التصميم",
+    "position": "مصمم UI/UX"
+  },
+  {
+    "id": 4,
+    "name": "سارة محمد",
+    "email": "sara@bdaiat.com",
+    "password": "123456",
+    "department": "تطوير البرمجيات",
+    "position": "مطور متقدم"
+  },
+  {
+    "id": 5,
+    "name": "علي حسن",
+    "email": "ali@bdaiat.com",
+    "password": "123456",
+    "department": "الاختبار",
+    "position": "مهندس اختبار"
+  },
+  {
+    "id": 6,
+    "name": "نور الدين",
+    "email": "nour@bdaiat.com",
+    "password": "123456",
+    "department": "تطوير البرمجيات",
+    "position": "مطور"
+  },
+  {
+    "id": 7,
+    "name": "مريم عبدالله",
+    "email": "mariam@bdaiat.com",
+    "password": "123456",
+    "department": "إدارة المشاريع",
+    "position": "منسق مشروع"
+  },
+  {
+    "id": 8,
+    "name": "خالد إبراهيم",
+    "email": "khalid@bdaiat.com",
+    "password": "123456",
+    "department": "التصميم",
+    "position": "مصمم جرافيك"
+  },
+  {
+    "id": 9,
+    "name": "هند محمد",
+    "email": "hind@bdaiat.com",
+    "password": "123456",
+    "department": "تطوير البرمجيات",
+    "position": "مطور متدرب"
+  },
+  {
+    "id": 10,
+    "name": "يوسف أحمد",
+    "email": "youssef@bdaiat.com",
+    "password": "123456",
+    "department": "الاختبار",
+    "position": "محلل اختبار"
+  }
+]
